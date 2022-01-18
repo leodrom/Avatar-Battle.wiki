@@ -1,1 +1,1 @@
-Welcome to the Avatar-Battle wiki!
+<TODO> Concept design
